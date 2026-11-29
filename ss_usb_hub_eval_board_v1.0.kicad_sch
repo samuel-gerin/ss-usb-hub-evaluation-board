@@ -504,9 +504,9 @@
 		)
 		(uuid "16bc0f13-2ecf-43d8-b37f-82738b6ea102")
 	)
-	(text "- TVS diode\n- Mounting Holes"
+	(text "- GND planes on all layers \n(provide enough clearance ss lanes)\n- phase match ss lanes\n- vias stitching\n- vias ss lane\n- silkscreen"
 		(exclude_from_sim no)
-		(at 223.012 81.788 0)
+		(at 206.248 93.726 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -629,7 +629,7 @@
 	)
 	(text "ToDo:"
 		(exclude_from_sim no)
-		(at 229.616 73.152 0)
+		(at 214.63 77.724 0)
 		(effects
 			(font
 				(size 3.81 3.81)
