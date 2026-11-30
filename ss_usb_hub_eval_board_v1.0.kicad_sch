@@ -504,7 +504,7 @@
 		)
 		(uuid "16bc0f13-2ecf-43d8-b37f-82738b6ea102")
 	)
-	(text "- GND planes on all layers \n(provide enough clearance ss lanes)\n- vias placement\n- phase match ss lanes\n- vias stitching\n- vias ss lane\n- silkscreen"
+	(text "- GND planes on all layers \n(provide enough clearance ss lanes)\n- silkscreen\n- phase match?"
 		(exclude_from_sim no)
 		(at 206.756 97.028 0)
 		(effects

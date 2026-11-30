@@ -11426,8 +11426,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1µ"
-			(at 152.146 107.696 0)
+		(property "Value" "10µ"
+			(at 151.13 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
