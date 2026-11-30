@@ -11470,7 +11470,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C19702"
 			(at 150.876 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -13282,6 +13282,17 @@
 			(at 55.88 180.34 0)
 			(hide yes)
 			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C13740"
+			(at 55.88 165.1 0)
+			(hide yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
