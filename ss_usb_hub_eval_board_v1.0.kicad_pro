@@ -250,11 +250,11 @@
           "spacing": 0.6
         },
         "diff_pair_skew_defaults": {
-          "corner_radius_percentage": 80,
+          "corner_radius_percentage": 100,
           "corner_style": 1,
-          "max_amplitude": 1.0,
-          "min_amplitude": 0.2,
-          "single_sided": false,
+          "max_amplitude": 0.25,
+          "min_amplitude": 0.1,
+          "single_sided": true,
           "spacing": 0.6
         },
         "single_track_defaults": {
