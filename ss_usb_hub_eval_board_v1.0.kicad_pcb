@@ -1203,7 +1203,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C238122"
+		(property "LCSC Part" "C238127"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1215,7 +1215,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C238122"
+		(property "LCSC" "C238127"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12507,7 +12507,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C238122"
+		(property "LCSC Part" "C238127"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12519,7 +12519,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C238122"
+		(property "LCSC" "C238127"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14494,7 +14494,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C238122"
+		(property "LCSC Part" "C238127"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14506,7 +14506,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C238122"
+		(property "LCSC" "C238127"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34067,7 +34067,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C238122"
+		(property "LCSC Part" "C238127"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -34079,7 +34079,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C238122"
+		(property "LCSC" "C238127"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")

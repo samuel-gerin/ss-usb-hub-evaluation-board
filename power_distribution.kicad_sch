@@ -5857,7 +5857,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C238122"
+		(property "LCSC" "C238127"
 			(at 108.204 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -6312,7 +6312,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C238122"
+		(property "LCSC" "C238127"
 			(at 108.204 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -8416,7 +8416,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C238122"
+		(property "LCSC" "C238127"
 			(at 108.204 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -8857,7 +8857,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C238122"
+		(property "LCSC" "C238127"
 			(at 108.204 163.83 90)
 			(hide yes)
 			(show_name no)
