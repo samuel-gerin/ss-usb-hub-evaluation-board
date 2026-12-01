@@ -504,9 +504,9 @@
 		)
 		(uuid "16bc0f13-2ecf-43d8-b37f-82738b6ea102")
 	)
-	(text "- silkscreen\n- phase match diff pair?\n- check clearance diff pair and gnd planes"
+	(text "- phase match diff pair?\n- check clearance diff pair and gnd planes"
 		(exclude_from_sim no)
-		(at 196.342 91.694 0)
+		(at 195.326 89.916 0)
 		(effects
 			(font
 				(size 2.54 2.54)
